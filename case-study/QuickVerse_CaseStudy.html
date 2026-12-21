@@ -514,13 +514,13 @@ blockquote cite{
 <section class="slide cover-slide" id="s01" aria-labelledby="h-cover">
   <div class="cover-grid">
     <div class="cover-copy">
-      <div class="kicker"><b>CASE STUDY</b> BROWSER EXTENSION · 2026</div>
+      <div class="kicker"><b>CASE STUDY</b> OPEN-SOURCE CHROME EXTENSION · 2026</div>
       <h1 id="h-cover">Quick<span>Verse</span></h1>
       <p class="cover-lede">Find, copy and paste a Bible verse without leaving your notes.</p>
-      <p class="cover-sub">A local-only Chrome extension that bundles the Tamil <strong>TOVBSI</strong> and English <strong>NIV</strong> and <strong>AMP</strong> texts — 93,307 verse slots across 1,189 chapters — behind one shortcut and one copy button.</p>
+      <p class="cover-sub">A local-only Chrome extension that bundles the Tamil <strong>TOVBSI</strong> and English <strong>NIV</strong> and <strong>AMP</strong> texts — 93,307 verse slots across 1,189 chapters — behind one shortcut and one copy button. Source is public on GitHub under the MIT license.</p>
       <div class="cover-meta">
         <div><span class="m-k">Role</span><span class="m-v">Solo — UI, parser, data pipeline</span></div>
-        <div><span class="m-k">Status</span><span class="m-v">v1.0.0 · unpacked prototype</span></div>
+        <div><span class="m-k">Status</span><span class="m-v">v1.0.0 · MIT · public source</span></div>
         <div><span class="m-k">Stack</span><span class="m-v">MV3 · vanilla JS · no network</span></div>
         <div><span class="m-k">Period</span><span class="m-v">May 2026</span></div>
       </div>
@@ -550,8 +550,9 @@ blockquote cite{
     </article>
 
     <article class="card sage c-contrib">
-      <span class="k">Contribution — solo</span>
-      <p>Popup interface and interaction model, a reference parser with 190 book aliases, the scripts that downloaded and parsed three translations, and a reproducible data audit.</p>
+      <span class="k">Contribution &amp; openness</span>
+      <p>Built solo and published publicly: the popup interface, a reference parser with 190 book aliases, the scripts that parsed three translations, and a reproducible audit — code under MIT.</p>
+      <span class="c-foot">Public since May 2026 · 0 forks, 0 external PRs — published, not yet adopted.</span>
     </article>
 
     <article class="card c-build">
@@ -568,7 +569,7 @@ blockquote cite{
 
   <div class="strip warn">
     <span class="sk">Limitation</span>
-    <span>Not published — there is no Chrome Web Store listing. No analytics, no user records: the repository documents only the author's own note-taking workflow. Two cross-translation data gaps and one UI state defect are documented on slides 09–11.</span>
+    <span>Not on the Chrome Web Store, and no external contributors yet. Code is MIT; the bundled scripture is not. No analytics, no user records — only the author's own workflow. Two data gaps and one UI defect are on slides 09–11.</span>
   </div>
 
   <footer class="s-foot"><span>QuickVerse · Case study</span><span class="f-num">02 / 12</span></footer>
@@ -632,6 +633,7 @@ blockquote cite{
         <li><span class="gid">G3</span><span class="gt">Tamil and English text in one place<em>TOVBSI, NIV, AMP</em></span><span class="ok">built</span></li>
         <li><span class="gid">G4</span><span class="gt">One-click copy with a clean citation<em>"text" — Reference (VERSION), as plain text</em></span><span class="ok">built</span></li>
         <li><span class="gid">G5</span><span class="gt">Offline and private<em>No network requests, no tracking, data bundled</em></span><span class="ok">built</span></li>
+        <li><span class="gid">G6</span><span class="gt">Public, inspectable source<em>Public GitHub repo since 22 May 2026; MIT for the code</em></span><span class="ok">built</span></li>
       </ul>
     </div>
 
@@ -641,7 +643,7 @@ blockquote cite{
         <li class="constraint"><span class="gid">C1</span><span class="gt">Manifest V3 popup, fixed 430 px wide<em>body { width: 430px } in popup.css — a narrow column, not a workspace</em></span></li>
         <li class="constraint"><span class="gid">C2</span><span class="gt">No build step, no dependencies<em>No package.json or bundler; three files of vanilla HTML, CSS and JS</em></span></li>
         <li class="constraint"><span class="gid">C3</span><span class="gt">Scripture must be local and key-free<em>21.7 MB of JSON shipped in the package</em></span></li>
-        <li class="constraint"><span class="gid">C4</span><span class="gt">Source texts come from third-party APIs<em>Redistribution terms are not documented in the repository</em></span></li>
+        <li class="constraint"><span class="gid">C4</span><span class="gt">Bundled scripture is third-party<em>MIT covers the code only — data/NOTICE.md records provenance</em></span></li>
       </ul>
     </div>
   </div>
@@ -753,9 +755,10 @@ blockquote cite{
 
     <!-- zero network -->
     <rect class="box-ink" x="402" y="50" width="356" height="96"></rect>
-    <text class="t-title t-white" x="416" y="78">ZERO NETWORK</text>
-    <text class="t-mono-d" x="416" y="101">No API calls, no remote fonts or assets, no</text>
-    <text class="t-mono-d" x="416" y="121">analytics. fetch() reads a packaged file.</text>
+    <text class="t-title t-white" x="416" y="73">ZERO NETWORK</text>
+    <text class="t-mono-d" x="416" y="94">No API calls, no remote fonts or assets, no</text>
+    <text class="t-mono-d" x="416" y="110">analytics. fetch() reads a packaged file.</text>
+    <text class="t-mono-d" x="416" y="126">3 files + JSON — no build step, no API key.</text>
 
     <!-- copy format -->
     <rect class="box-paper" x="402" y="160" width="356" height="136"></rect>
@@ -785,7 +788,7 @@ blockquote cite{
     <rect class="box-paper" x="836" y="330" width="300" height="92"></rect>
     <text class="t-title" x="856" y="360">GOOGLE DOCS / EDITOR</text>
     <text class="t-mono" x="856" y="384">user presses Ctrl+V</text>
-    <text class="t-mono" x="856" y="404">no site styling carried in the payload</text>
+    <text class="t-mono" x="856" y="404">no page styling carried in the text</text>
 
     <!-- popup.js -> clipboard, routed under the inside boxes -->
     <path class="flow" d="M362 278 H388 V452 H800 V206 H833" marker-end="url(#ah)"></path>
@@ -814,8 +817,8 @@ blockquote cite{
       <div class="d-body">
         <div class="drow"><span class="dk">Why</span><p>Works offline mid-sermon, keeps the privacy promise, and leaves no API key in the client.</p></div>
         <div class="drow"><span class="dk">Alternative</span><p>Query API.Bible per lookup — the acquisition scripts already had that access.</p></div>
-        <div class="drow"><span class="dk">Cost accepted</span><p>21.7 MB package; changing a translation needs a new release; redistribution terms need review.</p></div>
-        <div class="drow"><span class="dk">What it enables</span><p>A lookup that works with no Wi-Fi, and a privacy claim the code can back.</p></div>
+        <div class="drow"><span class="dk">Cost accepted</span><p>21.7 MB in the package and in every clone; a new translation needs a new release; text rights need review.</p></div>
+        <div class="drow"><span class="dk">What it enables</span><p>Offline lookup, a privacy claim the code can back, and a corpus anyone can diff in git.</p></div>
       </div>
       <div class="d-proof"><span class="dk">Measured · load + parse + render</span><p>30 ms NIV · 29 ms AMP<br>52 ms TOVBSI — median of 3 runs</p></div>
     </article>
@@ -839,7 +842,7 @@ blockquote cite{
         <div class="drow"><span class="dk">Why</span><p>Covers shorthand people actually type — <span class="mono">Ps 23:1</span>, <span class="mono">1 Cor 13:4</span>, <span class="mono">Song of Songs 2:1</span> — in 35 lines, with no dependency.</p></div>
         <div class="drow"><span class="dk">Alternative</span><p>Canonical-name matching only, or a reference-parsing library.</p></div>
         <div class="drow"><span class="dk">Cost accepted</span><p>190 entries to maintain by hand. Rejects valid forms: <span class="mono">Jn 3:16</span>, <span class="mono">John 3</span>, and every range.</p></div>
-        <div class="drow"><span class="dk">What it enables</span><p>Natural shorthand typing without shipping a reference-parsing dependency.</p></div>
+        <div class="drow"><span class="dk">What it enables</span><p>Natural shorthand with no dependency — and 190 aliases an outside contributor can extend.</p></div>
       </div>
       <div class="d-proof"><span class="dk">Verified input behaviour</span><p>✓ John 3:16 · ✓ 1 Cor 13:4 · ✓ Ps 23:1<br>✕ Jn 3:16 · ✕ John 3 · ✕ John 3:16-18</p></div>
     </article>
@@ -900,7 +903,7 @@ let lastIndex = -1, lastNum = <span class="kw">null</span>, match;
 
       <div class="finding soft">
         <b>Why it stayed hidden</b>
-        Original scripts only logged verse totals; nothing compared translations. The audit's key-set comparison exposed it. <em>The scripts now live only in git history.</em>
+        Original scripts only logged verse totals; the audit's key-set comparison exposed it. The scripts now live only in git history, so nobody can regenerate the corpus from today's tree. <em>An onboarding gap for a public repo.</em>
       </div>
     </div>
   </div>
@@ -931,17 +934,17 @@ popup.js book table: 66 books
 <span class="ok">OK: every book and chapter in popup.js is present, with no empty chapters</span>
 
 <span class="dim">— Cross-translation key alignment —</span>
-<span class="warn">niv has 1 key not in tovbsi: 3JN.1.15</span>
-<span class="warn">amp has 1 key not in niv: HAB.3.1</span>
-<span class="warn">amp has 1 key not in tovbsi: 3JN.1.15</span>
-<span class="warn">tovbsi has 1 key not in niv: HAB.3.1</span>
+<span class="warn">niv has 1 key(s) not in tovbsi: 3JN.1.15</span>
+<span class="warn">amp has 1 key(s) not in niv: HAB.3.1</span>
+<span class="warn">amp has 1 key(s) not in tovbsi: 3JN.1.15</span>
+<span class="warn">tovbsi has 1 key(s) not in niv: HAB.3.1</span>
 <span class="dim">— Verse-number gaps —</span>
 <span class="warn">niv: HAB 3: missing 1</span>
 amp: none
 tovbsi: none
 
 <span class="dim">→ exit 0: structural checks passed, findings reported</span></div>
-      <div class="t-caption">Verbatim audit output, section blank lines trimmed. Every number can be re-run. Structural and consistency check only — not a proofreading of the scripture text.</div>
+      <div class="t-caption">Audit output, abridged: blank lines, the data-dir line and the empty-slot list trimmed; status line added. Re-run it to verify every number. Structural check only — not a proofreading of the text.</div>
     </div>
     </div>
 
@@ -953,15 +956,16 @@ tovbsi: none
           <li>Cross-translation key alignment: 2 single-verse differences found.</li>
           <li>Translation load: 3 runs each, headless Chrome 158 — 30 / 29 / 52 ms median.</li>
           <li>7 UI states driven in the real popup: Tamil, dropdown, NIV, search, copy toast, AMP, empty verse.</li>
+          <li>Audit script ships in the repo; re-run it to verify.</li>
         </ul>
       </div>
       <div class="vlist no">
         <h4><span class="dot"></span>Not established</h4>
         <ul>
-          <li><strong>No automated test suite</strong> — zero test files in the repository.</li>
-          <li>Clipboard contents were not read back; headless Chrome blocked the read (<span class="mono">NotAllowedError</span>). Only the write path and its toast were observed.</li>
+          <li><strong>No automated test suite and no CI</strong> — zero test files; nothing runs the audit on a change.</li>
+          <li>Clipboard contents were not read back (headless <span class="mono">NotAllowedError</span>); only the write path and its toast were observed.</li>
           <li>Timings ran over local HTTP, not the <span class="mono">chrome-extension://</span> origin, and on one machine only.</li>
-          <li>No Web Store review, no real users, no accessibility audit.</li>
+          <li>No Web Store review, no external users, no accessibility audit.</li>
         </ul>
       </div>
     </div>
@@ -1003,7 +1007,7 @@ tovbsi: none
 
   <div class="remain">
     <b>What remains</b>
-    <span>Swallowing a chapter as <span class="mono">{}</span> trades silence for resilience — the audit now flags zero-verse chapters, but the parser left one real gap: NIV Habakkuk 3:1. And no retry can fix markup the parser never understood. The fetch scripts were removed from the working tree in <span class="mono">3ae8e1b</span>, so the pipeline is only reproducible from git history.</span>
+    <span>Swallowing a chapter as <span class="mono">{}</span> trades silence for resilience — the audit now flags zero-verse chapters, but the parser left one real gap: NIV Habakkuk 3:1. And no retry can fix markup the parser never understood. The fetch scripts were removed from the working tree in <span class="mono">3ae8e1b</span>, so anyone cloning today cannot regenerate the corpus — the biggest onboarding gap for a public repo.</span>
   </div>
 
   <footer class="s-foot"><span>QuickVerse · Case study</span><span class="f-num">10 / 12</span></footer>
@@ -1033,20 +1037,20 @@ tovbsi: none
         </div>
         <div class="lrow">
           <span class="lk">03</span>
-          <span class="lst"><b>Published</b><span>README lists Chrome Web Store as “Coming soon”; manifest still carries placeholder author and homepage.</span></span>
-          <span class="verdict no">No</span>
+          <span class="lst"><b>Source published</b><span>Public GitHub repo since 22 May 2026; MIT LICENSE, data notice, git history.</span></span>
+          <span class="verdict yes">Yes</span>
         </div>
         <div class="lrow">
           <span class="lk">04</span>
-          <span class="lst"><b>Used in practice</b><span>No analytics, no feedback records. Built for the author's own sermon notes.</span></span>
-          <span class="verdict nm">Not measured</span>
+          <span class="lst"><b>Chrome Web Store</b><span>README lists it as “Coming soon”; no listing exists.</span></span>
+          <span class="verdict no">No</span>
         </div>
         <div class="lrow">
           <span class="lk">05</span>
-          <span class="lst"><b>Production-validated</b><span>No evidence of reliability, licensing clearance or scale beyond one machine.</span></span>
-          <span class="verdict no">No</span>
+          <span class="lst"><b>Used or validated beyond one machine</b><span>No analytics, 0 forks, 0 external PRs; no evidence of reliability at scale.</span></span>
+          <span class="verdict nm">Not measured</span>
         </div>
-        <div class="ladder-cap">Completed scope: browse and search over three translations, formatted copy, keyboard shortcut, offline bundle, data audit script.</div>
+        <div class="ladder-cap">Completed scope: browse, search, formatted copy, shortcut, offline bundle, audit script — and a public MIT-licensed repo with issue templates.</div>
       </div>
 
       <figure class="defect-shot">
@@ -1061,14 +1065,14 @@ tovbsi: none
         <li><span class="gn">1</span><span>NIV <strong>Habakkuk 3:1</strong> is missing; TOVBSI lacks <strong>3 John 1:15</strong>. NIV also has 16 selectable slots with empty text.</span></li>
         <li><span class="gn">2</span><span><span class="inline-code">clearBrowse()</span> resets the text but not the button state: after an empty NIV slot, Copy stays enabled and clicking it silently does nothing.</span></li>
         <li><span class="gn">3</span><span><span class="inline-code">storage</span> is declared in the manifest but never called — a second permission with no capability behind it.</span></li>
-        <li><span class="gn">4</span><span>Placeholder metadata ships in <span class="inline-code">manifest.json</span>: author “Your Name”, homepage <span class="inline-code">github.com/your-username/bible-extension</span>.</span></li>
+        <li><span class="gn">4</span><span>No CI runs the audit, and the corpus cannot be rebuilt from the current tree — the fetch scripts were removed in <span class="inline-code">3ae8e1b</span>.</span></li>
       </ol>
 
       <h3><span class="gh">NEXT</span> Highest-value fixes</h3>
       <ol class="gaplist">
         <li><span class="gn">A</span><span>Parser: start a verse at chapter text when no leading marker exists; hide empty slots or label them “not in NIV”.</span></li>
-        <li><span class="gn">B</span><span>State: disable Copy whenever text is cleared. Then add tests for <span class="inline-code">parseReference</span> and run the audit in CI.</span></li>
-        <li><span class="gn">C</span><span>Ship-readiness: real manifest metadata, drop <span class="inline-code">storage</span>, document scripture licensing, then submit to the Chrome Web Store.</span></li>
+        <li><span class="gn">B</span><span>State: disable Copy whenever text is cleared. Add <span class="inline-code">parseReference</span> tests and run the audit in CI.</span></li>
+        <li><span class="gn">C</span><span>Ship-readiness: drop <span class="inline-code">storage</span>, restore the fetch scripts, then submit to the Chrome Web Store. Text rights stay with the publishers.</span></li>
       </ol>
     </div>
   </div>
@@ -1082,21 +1086,26 @@ tovbsi: none
 <section class="slide dark" id="s12" aria-labelledby="h-close">
   <header class="s-head" style="border-color:var(--sage)">
     <div class="kicker"><b>12</b> LINKS &amp; CLOSING</div>
-    <h2 class="title" id="h-close" style="color:var(--paper);font-size:38px">Inspect it, run it, re-check the numbers</h2>
+    <h2 class="title" id="h-close" style="color:var(--paper);font-size:38px">Clone it, run it, then fix what I didn't</h2>
   </header>
 
   <div class="closing">
     <div class="closing-copy">
-      <p class="big">A small tool for a repeated friction — <span>and the audit to say what still doesn't work.</span></p>
+      <p class="big">A small tool for a repeated friction — <span>published so someone else can fix what I didn't.</span></p>
       <p>The interesting part was not the popup; it was getting three translations into a machine-readable shape, measuring what the bundle actually costs, and being precise about the gaps rather than hiding them behind a polished screen.</p>
-      <div class="contact-line"><b>Contact</b> via GitHub — repository linked opposite</div>
+      <p>The code is MIT-licensed and the git history is public. Issues and pull requests are open — the audit script, the 190-entry alias map, and the parser are all small enough to change in an afternoon.</p>
+      <div class="contact-line"><b>Open source</b> MIT code · issues and PRs welcome</div>
     </div>
 
     <div class="links" aria-label="Project links and status">
       <a href="https://github.com/ronnie-allen/QuickVerse">
         <span class="lk2">Source repository</span>
-        <span class="lv">github.com/ronnie-allen/QuickVerse<small>Extension package, data, audit script, git history</small></span>
+        <span class="lv">github.com/ronnie-allen/QuickVerse<small>Extension, data, audit script, LICENSE, issue templates</small></span>
       </a>
+      <div class="lrow12">
+        <span class="lk2">License</span>
+        <span class="lv">MIT — code only<small>Bundled scripture is third-party; see data/NOTICE.md</small></span>
+      </div>
       <div class="lrow12">
         <span class="lk2">Run it locally</span>
         <span class="lv">chrome://extensions → Developer mode → Load unpacked → <span class="mono">bible-extension/</span></span>
@@ -1105,6 +1114,10 @@ tovbsi: none
         <span class="lk2">Re-run the data audit</span>
         <span class="lv mono" style="font-size:15px">node bible-extension/scripts/audit-data.js</span>
       </div>
+      <a href="https://github.com/ronnie-allen/QuickVerse/issues">
+        <span class="lk2">Contribute</span>
+        <span class="lv">Issues and pull requests<small>Good first tasks: the alias map, parseReference()</small></span>
+      </a>
       <div class="lrow12">
         <span class="lk2">Status · v1.0.0</span>
         <span class="lv">Unpacked prototype — not on the Chrome Web Store<span class="status-badge">No listing</span></span>

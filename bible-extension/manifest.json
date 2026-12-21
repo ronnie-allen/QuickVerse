@@ -3,8 +3,8 @@
   "name": "QuickVerse",
   "version": "1.0.0",
   "description": "Browse and copy Bible verses in Tamil (TOVBSI) and English (NIV, AMP) — one-click paste into Google Docs",
-  "author": "Your Name",
-  "homepage_url": "https://github.com/your-username/bible-extension",
+  "author": "ronnie-allen",
+  "homepage_url": "https://github.com/ronnie-allen/QuickVerse",
   "permissions": [
     "clipboardWrite",
     "storage"

@@ -56,3 +56,25 @@ Coming soon.
 ## Privacy
 
 QuickVerse collects nothing. No analytics, no network requests, no data sent anywhere. Clipboard access only happens when you click the copy button. All Bible data is bundled locally.
+
+## Contributing
+
+Issues and pull requests are welcome at [github.com/ronnie-allen/QuickVerse](https://github.com/ronnie-allen/QuickVerse).
+
+1. Clone the repo and load `bible-extension/` as an unpacked extension (see Installation above).
+2. Make your change — there is no build step, so reloading the extension is enough.
+3. Run the data audit before opening a PR:
+
+   ```
+   node bible-extension/scripts/audit-data.js
+   ```
+
+   It exits non-zero if a book or chapter is missing from any translation, and prints the cross-translation gaps it finds.
+
+Good first tasks: the reference parser rejects valid shorthand like `Jn 3:16` and `John 3` (see `parseReference()` in `popup/popup.js`), and the alias map has 190 hand-maintained entries.
+
+## License
+
+The extension source is [MIT licensed](LICENSE) — the HTML, CSS, JavaScript, audit script and manifest.
+
+The bundled Bible text in `bible-extension/data/` is **not** covered by that license. Those are third-party translations; see [`bible-extension/data/NOTICE.md`](bible-extension/data/NOTICE.md) for where each file came from and which terms apply.
